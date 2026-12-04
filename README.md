@@ -1,23 +1,18 @@
-
 # Hi there, I'm Okigbo Jude Chukwuemeka 👋
 
-### Junior Frontend Developer | Building Real Websites for Real Businesses
+### Frontend Developer | Warri, Nigeria
 
-I'm a frontend developer learning by building real projects - not just tutorials.
+I build clean, fast, mobile-friendly websites for small businesses - Hotels, Stores, Events.
 
-**What I do:**
-- 🌐 Business Websites - Hotels, Schools, Events, E-commerce
-- ⚡ Frontend - HTML, CSS, JavaScript, React
-- 📱 Responsive Design - Looks perfect on phone & laptop
+### 🛠️ Skills
+HTML | CSS | JavaScript | Git & GitHub | Responsive Design
 
-**My Best Work:**
-- 🏨 Golden View Hotel - Hotel booking website
-- 🛒 E-commerce App - Full online store
-- 🎉 Golden Touch Events - Event booking platform
+### 🚀 Featured Projects
+- 🏨 [Golden View Hotel](https://okigbochukwu49-stack.github.io/golden-view-hotel/)
+- 🛒 [Ecommerce App](https://okigbochukwu49-stack.github.io/ecommerce-app/)
+- ✨ [Golden Touch Events](https://okigbochukwu49-stack.github.io/Golden-Touch-Events/)
+- 💼 [Portfolio App](https://okigbochukwu49-stack.github.io/portfolio-app/)
 
-**Currently:**
-- 🔭 Building more real-world projects
-- 🌱 Learning React & JavaScript deeper
-- 💼 Open to internships, junior roles & freelance work
-
-📍 Warri, Delta State, Nigeria | 📫 Open to work - message me here on GitHub!
+### 📩 Let's Work Together
+📧 okigbochukwu49@gmail.com
+📍 Warri, Delta State, Nigeria
