@@ -1,16 +1,23 @@
-## Hi there 👋
 
-<!--
-**okigbochukwu49-stack/okigbochukwu49-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Okigbo Jude Chukwuemeka 👋
 
-Here are some ideas to get you started:
+### Junior Frontend Developer | Building Real Websites for Real Businesses
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a frontend developer learning by building real projects - not just tutorials.
+
+**What I do:**
+- 🌐 Business Websites - Hotels, Schools, Events, E-commerce
+- ⚡ Frontend - HTML, CSS, JavaScript, React
+- 📱 Responsive Design - Looks perfect on phone & laptop
+
+**My Best Work:**
+- 🏨 Golden View Hotel - Hotel booking website
+- 🛒 E-commerce App - Full online store
+- 🎉 Golden Touch Events - Event booking platform
+
+**Currently:**
+- 🔭 Building more real-world projects
+- 🌱 Learning React & JavaScript deeper
+- 💼 Open to internships, junior roles & freelance work
+
+📍 Warri, Delta State, Nigeria | 📫 Open to work - message me here on GitHub!
