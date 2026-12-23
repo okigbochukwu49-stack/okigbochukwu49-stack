@@ -16,7 +16,7 @@ Check exam results online with Exam Number / PIN. Shows subjects, scores, grades
 
 ### 🏨 Golden View Hotel
 Hotel booking website with rooms, gallery, and booking form.
-🔗 Live Demo: [Paste your Golden View Hotel link here]
+🔗 Live Demo: https://okigbochukwu49-stack.github.io/golden-view-hotel/
 
 ### 🛒 Ecommerce App
 Online store with products, cart, search and checkout.
