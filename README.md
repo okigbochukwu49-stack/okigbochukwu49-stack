@@ -20,7 +20,7 @@ Hotel booking website with rooms, gallery, and booking form.
 
 ### 🛒 Ecommerce App
 Online store with products, cart, search and checkout.
-🔗 Live Demo: [Paste your Ecommerce App link here]
+🔗 Live Demo: https://okigbochukwu49-stack.github.io/ecommerce-app/
 
 ### 💼 Portfolio App
 My personal portfolio to showcase my projects.
